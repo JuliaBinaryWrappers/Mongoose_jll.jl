@@ -1,160 +1,160 @@
 [[Mongoose]]
 arch = "aarch64"
-git-tree-sha1 = "1572f36c9ba3c67b7b387155ea499681c1119975"
+git-tree-sha1 = "23aeb13aa82568391f200879a03660809080b630"
 os = "macos"
 
     [[Mongoose.download]]
-    sha256 = "036eeaf03f5f52f4a680b3c6a21b5f30b5b6e39f5bfa5e4f433e43ade8a3464e"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "a654a46d0fe40957084acc398726f1e09c6e64b84a6c5e42510f1aea24d4e3f9"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-apple-darwin.tar.gz"
 [[Mongoose]]
 arch = "aarch64"
-git-tree-sha1 = "3c037703fd9ce898e0d7ca4799ba555833aaf59e"
+git-tree-sha1 = "15f866025325f39d6ccf0afc3f42315d05a656eb"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "c5d66984cb940f86b47318f4f101e62000ff27c17b0300b4f95d34b48782521d"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "e7496a47b5a7fd77d9ec49f9a2e4f437308f7c3e3efd1a39605578d401cecd3e"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-linux-gnu.tar.gz"
 [[Mongoose]]
 arch = "aarch64"
-git-tree-sha1 = "3e942add59468d563114e0d11d6c9eb7184ca197"
+git-tree-sha1 = "628e0fc1aa4f75375996b4b895e5d0d3c0cf7d72"
 libc = "musl"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "42f661236390fb1c21cb7b161ee03fefedce78922e919e6c2c10a24e0e8a31af"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.aarch64-linux-musl.tar.gz"
+    sha256 = "dc1677ff37d6631b5b60a51482bffd57fe7fc103dca07bc06f00edc65b343f50"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-linux-musl.tar.gz"
 [[Mongoose]]
 arch = "aarch64"
-git-tree-sha1 = "36dc9169bd88c4d906f719ff4e69be370f29d8bf"
+git-tree-sha1 = "a193f9722e77145a774a25eee6b7a632ed7bf624"
 os = "freebsd"
 
     [[Mongoose.download]]
-    sha256 = "f788272a90373362eac433725278fb60d1749f009e23c2d7d598ce465ea62349"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "368ace66ee38eedcfea544f75693f550dee35b75a54f5c37962b297f573c20dc"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-unknown-freebsd.tar.gz"
 [[Mongoose]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "0886050f136a29e344180dcfc178b630c79480a8"
+git-tree-sha1 = "ae3a07beed4f40869d92eb299e231bb3d964d795"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "b2e4a0c5000358407ec1fb48f7ae9ae2ca466b212e25667c33977b4ef9295262"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "7f5560a612ddf85696dc86e0ded017e2804fdfbd18fad07248a10631be00ad42"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv6l-linux-gnueabihf.tar.gz"
 [[Mongoose]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "5f080cc9bc8d02ae6fe9a1bbb611a7bf15889824"
+git-tree-sha1 = "7040b098c8bba4b39d6485c2531e123cb6831354"
 libc = "musl"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "367966f1a69de92eb8ea9da32d71ac78f5d633681d0c92c56f849cbe76e45430"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "713e1a1441618afea679aa766287d25e69424ead23d3fab054f8385f2fa7d987"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv6l-linux-musleabihf.tar.gz"
 [[Mongoose]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "64e51f2b69cbedb52630d86bc916a18fa35a61f5"
+git-tree-sha1 = "b5a25175c5a2fa5a3248f87c723df43a2b8075b7"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "f941b77a30c5658d179e1c721d0690a8fbe024bcadcc7e75f4d157f0404c28e0"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "56f8955ee328c24fddf9171bc9496b0c3b24488f9eeebdd699ee5aaec6365ae8"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv7l-linux-gnueabihf.tar.gz"
 [[Mongoose]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "66cfc65710fe1a6ae57df5207e649444ebbba7d7"
+git-tree-sha1 = "7be6d8f3e2c0e9ac44f8a134f3c3ffeaf470d6ed"
 libc = "musl"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "e2e9fd8c98f17ca1adfd97f816c70ac8596cef6ed7e260617c9e3828d956f36e"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "6e22fd75e56a0d050edc186a98ed2688dc471614b904b3b230a4f37d5c1aabfc"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv7l-linux-musleabihf.tar.gz"
 [[Mongoose]]
 arch = "i686"
-git-tree-sha1 = "f39edee66eb64d964753e47afc21f1d63af136b7"
+git-tree-sha1 = "24c48828884d285f14594c56b6d3b96c4076e2dc"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "0ac06e1dac4253aa6c75d08fb9e2d65391a5a534e8c68910102da64b59e22a52"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.i686-linux-gnu.tar.gz"
+    sha256 = "4bcf908586e89f8b5b9252b8a7f14ad66985c9d20de7979f40c1e310f78dfeae"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-linux-gnu.tar.gz"
 [[Mongoose]]
 arch = "i686"
-git-tree-sha1 = "b74db861e3de90cb2c6a4fcaba7c22fd5695bde3"
+git-tree-sha1 = "4e878f5a0405466b199175028d742da3e34000c1"
 libc = "musl"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "44adf1c5347e2a8aa82a9d8085353ab104613bb4e7e877bb9a39dbfc217fcecf"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.i686-linux-musl.tar.gz"
+    sha256 = "4bd05f9475bdb89aef0cf2e7ef3817a696225f3386d1fca5a34ad4743f2cb1a7"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-linux-musl.tar.gz"
 [[Mongoose]]
 arch = "i686"
-git-tree-sha1 = "9389f63176c7a0f5040483878b7a08f4a7d8ac09"
+git-tree-sha1 = "314d425afd90c7af51cd6aa569fae1fa085394af"
 os = "windows"
 
     [[Mongoose.download]]
-    sha256 = "df2fdc9ae033175cb9703a158036c7854ebe8bd1a3f58be265d158a61d728938"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.i686-w64-mingw32.tar.gz"
+    sha256 = "1e8dca8a9b48cf7bb29e8f9fbc9cfdcf02cead59974e4a7e801b761848e00a71"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-w64-mingw32.tar.gz"
 [[Mongoose]]
 arch = "powerpc64le"
-git-tree-sha1 = "b261f113a47037bf203ae49b41260035b99e30e8"
+git-tree-sha1 = "34cef20d5adfade3978a0383cb6efa624ea39652"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "c9d96831f5eb7858dde3a16e11667d305117fc31ab478e74c1416ca5d8093d23"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a3be92d1f25c5aa6cef5a82772ec2e5d14923e37f7d17ef0c401cc03d2fbdd1c"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.powerpc64le-linux-gnu.tar.gz"
 [[Mongoose]]
 arch = "riscv64"
-git-tree-sha1 = "e7fe145fc550d4ebfa3187c687d87736960b49e7"
+git-tree-sha1 = "1214af9626055c15d9eb5af2b97a20b3f3f27fa4"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "dc029b4bad57651aaf4617007cf5a9be9cd7c3750d539cea4a80f8e86a82a246"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "68798bf563c1eef07dfbd8e5973f60e0a36f15b7e0798bcb75bb4c0ef246f4ed"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.riscv64-linux-gnu.tar.gz"
 [[Mongoose]]
 arch = "x86_64"
-git-tree-sha1 = "f0ceb5ba2d128727e5676628caddea35b415093b"
+git-tree-sha1 = "6975f6dad8a0a1fddd6d6c9881983c8d4f6dd1da"
 os = "macos"
 
     [[Mongoose.download]]
-    sha256 = "f5e57df4ad39c5d1fcf65d266bc5cdace7d758e82629fbe1786bd9e5ef9c608c"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "4a593576a3d8699affd9a6504d9b10b32167fe821fcf3188bd60b13daefdb666"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-apple-darwin.tar.gz"
 [[Mongoose]]
 arch = "x86_64"
-git-tree-sha1 = "ed572bb58e58034ee0a7ed48dbf810e40f6e771d"
+git-tree-sha1 = "3829ad94124ca0cad72f293f14a43aeb6b28a1cf"
 libc = "glibc"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "babe01be6ff698147c154984d2dfdc833dc756657cc33ceb7009f87a0cd9abd4"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "1ca55c675021f0b2ab5a6018a53c48632c5a6e1d8a0512db80c6c18b9fefb6b8"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-linux-gnu.tar.gz"
 [[Mongoose]]
 arch = "x86_64"
-git-tree-sha1 = "cf8146f7c7b8c1f22320948823572d00034d86d1"
+git-tree-sha1 = "6c89f8269411b0c1d137db8b04d580e5825f7b7e"
 libc = "musl"
 os = "linux"
 
     [[Mongoose.download]]
-    sha256 = "ae9ce0afa8a7aa987ec0a05257e45a93324089c042780b53450d8602a2b4f1a2"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.x86_64-linux-musl.tar.gz"
+    sha256 = "b06bd5070c99fd8773450fab4d76cd6c10832656bb44ecbd1fa892e38de26184"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-linux-musl.tar.gz"
 [[Mongoose]]
 arch = "x86_64"
-git-tree-sha1 = "ac103b70277fa10cb63c1cfa6ccd53f277f3a089"
+git-tree-sha1 = "a8e0e9e8bd57631237ac4ca27e2154368f508a80"
 os = "freebsd"
 
     [[Mongoose.download]]
-    sha256 = "cd95f5b90c9b42cdf570790c7ed44de59fe628bf41c291c8557ebb2a8e346823"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "b298f4adac089e84f4bd77d489e84f04eae24d9cd1f00520e00af656b284b4da"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-unknown-freebsd.tar.gz"
 [[Mongoose]]
 arch = "x86_64"
-git-tree-sha1 = "2be0ec752b0ed98224e98d340f0cf0c2e5ed1115"
+git-tree-sha1 = "ab279842eff219cda8dc79f7a0150362dd884ee4"
 os = "windows"
 
     [[Mongoose.download]]
-    sha256 = "c702e32143c63cc4276fb03fdd7c0c12d16355ffe6684f57913385b97d63eb4a"
-    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.23.1+0/Mongoose.v7.23.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "850d70156cde314b70f94aedf32aacb3f2392d52e774278d7ae03db019dcc6b6"
+    url = "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-w64-mingw32.tar.gz"
